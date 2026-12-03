@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ブロック崩し</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game">
+  <canvas id="cv" width="480" height="640"></canvas>
+
+  <section class="screen active" id="start">
+    <h1>ブロック崩し</h1>
+    <p>マウスやタッチ、または ← → キーでバーを動かし、ボールを打ち返してブロックをすべて壊そう。</p>
+    <button id="startBtn">ゲームスタート</button>
+  </section>
+
+  <section class="screen" id="clear">
+    <h2>クリア！</h2>
+    <p>すべてのブロックを壊しました。</p>
+    <button class="toStart">スタート画面に戻る</button>
+  </section>
+
+  <section class="screen" id="over">
+    <h2>ゲームオーバー</h2>
+    <p>ボールを落としてしまいました。</p>
+    <button class="toStart">スタート画面に戻る</button>
+  </section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
